@@ -2,6 +2,10 @@
 
 Zero-trust **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for **Claude Code**, **Claude Desktop**, **Cursor**, and multi-agent engineering teams.
 
+- **Run Hosted on Apify Store (Pay-Per-Event)**: [flyinghippo/mcp-security-token-auditor](https://apify.com/flyinghippo/mcp-security-token-auditor)
+- **Free Browser Companion**: [PromptVault Token Optimizer](https://tryouraitools.com/tools/promptvault/) · [Compliance & Security Hub](https://tryouraitools.com/kit/)
+- **Offline Pro Kits (One-Time License)**: [Claude Code & Multi-Agent Token Cost Guardrail Kit ($49)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit) · [Enterprise Agentic Ops & MCP Security Kit ($99)](https://9062378722276.gumroad.com/l/enterprise-agentic-ops-mcp-security-kit)
+
 ## Pay-Per-Event Pricing & MCP Tools
 
 | Tool / PPE Event | Price (USD) | Audit Output |
