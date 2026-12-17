@@ -1,5 +1,9 @@
 # MCP Security, Secret Leak & Prompt Cache Token Auditor (`mcp-security-token-auditor`)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/mcp-security-token-auditor/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/mcp-security-token-auditor)
+
+> 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/mcp-security-token-auditor](https://glama.ai/mcp/servers/xiaomo945/mcp-security-token-auditor).
+
 Zero-trust **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for **Claude Code**, **Claude Desktop**, **Cursor**, and multi-agent engineering teams.
 
 - ⚡ **3-Second Quickstart (Free Remote MCP or Local Stdio)**: `npx -y mcp-remote https://mcp.apify.com/?actors=flyinghippo/mcp-security-token-auditor` · Local: `git clone https://github.com/xiaomo945/mcp-security-token-auditor && node src/main.mjs --mcp-stdio`
