@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "name": "mcp-security-token-auditor",
+  "title": "MCP Security, Secret Leak & Prompt Cache Token Auditor (MCP Server)",
+  "description": "Pay-Per-Event & MCP-ready B2B utility for Claude Code, Cursor, and AI agent developers: audits mcp.json least-privilege risks, scans for redacted secret patterns, and quantifies Anthropic/OpenAI prompt cache efficiency and tool-schema token bloat.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "payPerEvent": "./pay_per_event.json",
+  "mcpReady": true,
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 180
+  },
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "MCP Security & Token Audit Results",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["mode", "ok", "verdict", "score", "summary", "findings"]
+          }
+        }
+      }
+    }
+  }
+}

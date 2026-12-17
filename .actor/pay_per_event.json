@@ -1,0 +1,26 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor run or MCP session startup",
+      "eventDescription": "Charged once per Actor execution or MCP server initialization.",
+      "eventPriceUsd": 0.0005
+    },
+    "mcp-least-privilege-lint": {
+      "eventTitle": "MCP Config & Tool Schema Least-Privilege Lint",
+      "eventDescription": "Audits mcp.json / tool schemas for wildcard fs/shell scopes, hardcoded env secrets, and tool-definition token bloat.",
+      "eventPriceUsd": 0.005
+    },
+    "secret-leak-scan": {
+      "eventTitle": "Redacted Secret & Credential Leak Scan",
+      "eventDescription": "Scans config, tool definitions, or logs for leaked API keys, tokens, and private keys without echoing raw secrets.",
+      "eventPriceUsd": 0.006
+    },
+    "prompt-cache-token-audit": {
+      "eventTitle": "Prompt Cache Hit-Rate & Token Bloat Audit",
+      "eventDescription": "Analyzes usage records and prompt prefix stability to calculate cache hit rates, wasted USD spend, and compression savings.",
+      "eventPriceUsd": 0.008
+    }
+  }
+}

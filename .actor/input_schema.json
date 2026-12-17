@@ -1,0 +1,29 @@
+{
+  "title": "MCP Security & Token Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Audit Mode",
+      "type": "string",
+      "description": "Deterministic audit mode to execute (or batch_all for combined audit).",
+      "enum": ["mcp-least-privilege-lint", "secret-leak-scan", "prompt-cache-token-audit", "batch_all"],
+      "default": "mcp-least-privilege-lint"
+    },
+    "mcpConfig": {
+      "title": "MCP Config (mcp.json) & Optional Tool Schemas",
+      "type": "object",
+      "description": "Object containing mcpServers map and optional toolSchemas[] array for least-privilege and schema-bloat analysis."
+    },
+    "scanPayload": {
+      "title": "Config / Log Payload to Scan for Credentials",
+      "type": "object",
+      "description": "Object containing text or content string to scan for leaked API keys without returning raw secret values."
+    },
+    "usagePayload": {
+      "title": "Prompt Cache & Token Usage Telemetry",
+      "type": "object",
+      "description": "Object with modelTier, runs[] ({ inputTokens, cacheReadTokens, cacheWriteTokens, outputTokens, dynamicPrefixDetected }), or systemPrompts[]."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "mcp-security-token-auditor",
+  "version": "1.0.0",
+  "description": "Pay-Per-Event Apify Actor & Native MCP Server for Claude Code / Cursor MCP least-privilege security audits, masked secret-leak scanning, and prompt cache token cost optimization.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://tryouraitools.com/kit/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/mcp-security-token-auditor.git"
+  },
+  "scripts": {
+    "test": "node --test tests/test_actor.mjs",
+    "start": "node src/main.mjs",
+    "start:mcp-stdio": "node src/main.mjs --mcp-stdio"
+  },
+  "optionalDependencies": {
+    "apify": "^3.2.6"
+  },
+  "keywords": [
+    "apify-actor",
+    "mcp-server",
+    "pay-per-event",
+    "claude-code",
+    "cursor-mcp",
+    "mcp-security",
+    "prompt-cache",
+    "token-optimization"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
