@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.xiaomo945/mcp-security-token-auditor",
+  "title": "MCP Security & Token Auditor",
+  "description": "Native MCP Server for Claude Code and Cursor least-privilege security auditing, prompt-injection scanning, and token-bloat detection.",
+  "repository": {
+    "url": "https://github.com/xiaomo945/mcp-security-token-auditor",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcp-security-token-auditor",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
