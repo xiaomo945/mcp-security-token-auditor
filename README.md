@@ -43,7 +43,7 @@ curl -sS -X POST "https://mcp-secops-finops-gateway.f76560453.workers.dev/mcp" \
 Zero-trust **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for **Claude Code**, **Claude Desktop**, **Cursor**, and multi-agent engineering teams.
 
 - ⚡ **3-Second Quickstart (Free Remote MCP or Local Stdio)**: `npx -y mcp-remote https://mcp.apify.com/?actors=flyinghippo/mcp-security-token-auditor` · Local: `git clone https://github.com/xiaomo945/mcp-security-token-auditor && node src/main.mjs --mcp-stdio`
-- 🌐 **Free 60s Browser Companion**: [PromptVault Token Optimizer](https://tryouraitools.com/tools/promptvault/) · [Compliance & Security Hub](https://tryouraitools.com/kit/)
+- 🌐 **Free 60s Browser Companion**: [PromptVault Token Optimizer](https://tryouraitools.com/tools/promptvault/?utm_source=github&utm_medium=readme&utm_campaign=mcp_security_token_auditor) · [Compliance & Security Hub](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=mcp_security_token_auditor)
 - 🔌 **Hosted Apify PPE & Offline Pro Upgrades**: [Apify Store (`$0.005–$0.008`/audit)](https://apify.com/flyinghippo/mcp-security-token-auditor) · [Token Cost Guardrail Kit (`$49`)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit) · [Enterprise MCP Security Kit (`$99`)](https://9062378722276.gumroad.com/l/enterprise-agentic-ops-mcp-security-kit) · [BP1 All-Access Suite (`$149` Creem)](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG)
 
 ## Pay-Per-Event Pricing & MCP Tools
@@ -78,13 +78,13 @@ node src/main.mjs --mcp-stdio
 
 ## Upgrade to Full Offline Enterprise Security & Guardrail Kits
 
-- **Free Zero-Upload Local Prompt & Agent Tools**: https://tryouraitools.com/tools/promptvault/
+- **Free Zero-Upload Local Prompt & Agent Tools**: https://tryouraitools.com/tools/promptvault/?utm_source=github&utm_medium=readme&utm_campaign=mcp_security_token_auditor
 - **Free 1-Page AI Coding Rules & MCP Security Checklist (Gist)**: https://gist.github.com/xiaomo945/8247a784a282a3f4110a50edad7a7390
 - **Free 1-Page 2027 B2B Micro-SaaS Security & SOC 2 Readiness Checklist (Gist)**: https://gist.github.com/xiaomo945/011611efb55320887d0dc8bdb3c17bcc
 - **All 10 Free 2027 Compliance & Security Checklists (Master Index Gist)**: https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5
 - **Free 1-Page 2027 B2B MSA, DPA & Mutual NDA Redline Playbook (Gist)**: https://gist.github.com/xiaomo945/27e3193075a6d0919eeba53def9fef93
-- **Compliance & Agent Engineering Guides**: https://tryouraitools.com/guides/
-- **Enterprise Agentic Ops & MCP Security Kit ($99) & $49 Token Cost Guardrail Kit**: https://tryouraitools.com/kit/
+- **Compliance & Agent Engineering Guides**: https://tryouraitools.com/guides/?utm_source=github&utm_medium=readme&utm_campaign=mcp_security_token_auditor
+- **Enterprise Agentic Ops & MCP Security Kit ($99) & $49 Token Cost Guardrail Kit**: https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=mcp_security_token_auditor
 
 ## Run Automated Tests
 
