@@ -4,6 +4,42 @@
 
 > 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/mcp-security-token-auditor](https://glama.ai/mcp/servers/xiaomo945/mcp-security-token-auditor).
 
+## Hosted Cloud MCP Gateway (20 Free Daily Calls, Zero Signup)
+
+Test **Streamable-HTTP MCP** least-privilege linting, secret-leak scanning, and Prompt Cache Token FinOps directly in Cursor, Claude Desktop, Windsurf, or CI/CD with zero local setup.
+
+- **Hosted MCP Endpoint**: `https://mcp-secops-finops-gateway.f76560453.workers.dev/mcp` (**20 free daily calls, no API key required**)
+- **Discovery & OpenAPI 3.1**: [`/`](https://mcp-secops-finops-gateway.f76560453.workers.dev/) | [`/openapi.json`](https://mcp-secops-finops-gateway.f76560453.workers.dev/openapi.json) | [`/.well-known/mcp.json`](https://mcp-secops-finops-gateway.f76560453.workers.dev/.well-known/mcp.json)
+
+### 10-Second Zero-Signup Test (`curl`)
+```bash
+curl -sS -X POST "https://mcp-secops-finops-gateway.f76560453.workers.dev/mcp" \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"prompt-cache-token-audit","arguments":{"modelTier":"claude-opus","runs":[{"inputTokens":100000,"cacheReadTokens":10000,"outputTokens":200}]}}}'
+```
+
+### One-Click Cursor / Windsurf / Claude `mcp.json`
+```json
+{
+  "mcpServers": {
+    "ai-secops-finops": {
+      "url": "https://mcp-secops-finops-gateway.f76560453.workers.dev/mcp"
+    }
+  }
+}
+```
+*(Claude Desktop users can connect via `npx -y mcp-remote https://mcp-secops-finops-gateway.f76560453.workers.dev/mcp`.)*
+
+### Free Daily Trial vs Monthly Subscriptions (Cancel Anytime)
+| Plan | Quota | Price | Subscribe |
+|---|---|---|---|
+| **Free Daily Trial** | 20 calls / day (zero signup) | Free | Call `/mcp` without auth |
+| **Pro** | 15,000 calls / mo | `$49/mo` | [Subscribe Pro ($49/mo)](https://www.creem.io/product/prod_3jJIDneSqoc7ERfdSgDAFw) |
+| **Team** | 75,000 calls / mo | `$149/mo` | [Subscribe Team ($149/mo)](https://www.creem.io/product/prod_4TKWHkF3ryFThf6vxej1kP) |
+| **Enterprise** | 250,000 calls / mo | `$299/mo` | [Subscribe Enterprise ($299/mo)](https://www.creem.io/product/prod_32AOrjTaBlAj2j7T4cOAmM) |
+
+---
+
 Zero-trust **Apify Pay-Per-Event (PPE)** Actor & **Model Context Protocol (MCP)** server (`mcpReady: true`) built for **Claude Code**, **Claude Desktop**, **Cursor**, and multi-agent engineering teams.
 
 - ⚡ **3-Second Quickstart (Free Remote MCP or Local Stdio)**: `npx -y mcp-remote https://mcp.apify.com/?actors=flyinghippo/mcp-security-token-auditor` · Local: `git clone https://github.com/xiaomo945/mcp-security-token-auditor && node src/main.mjs --mcp-stdio`
