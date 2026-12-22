@@ -82,6 +82,7 @@ node src/main.mjs --mcp-stdio
 - **Free 1-Page AI Coding Rules & MCP Security Checklist (Gist)**: https://gist.github.com/xiaomo945/8247a784a282a3f4110a50edad7a7390
 - **Free 1-Page 2027 B2B Micro-SaaS Security & SOC 2 Readiness Checklist (Gist)**: https://gist.github.com/xiaomo945/011611efb55320887d0dc8bdb3c17bcc
 - **All 10 Free 2027 Compliance & Security Checklists (Master Index Gist)**: https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5
+- **Free 1-Page 2027 B2B MSA, DPA & Mutual NDA Redline Playbook (Gist)**: https://gist.github.com/xiaomo945/27e3193075a6d0919eeba53def9fef93
 - **Compliance & Agent Engineering Guides**: https://tryouraitools.com/guides/
 - **Enterprise Agentic Ops & MCP Security Kit ($99) & $49 Token Cost Guardrail Kit**: https://tryouraitools.com/kit/
 
