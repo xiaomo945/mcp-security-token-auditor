@@ -43,6 +43,7 @@ node src/main.mjs --mcp-stdio
 ## Upgrade to Full Offline Enterprise Security & Guardrail Kits
 
 - **Free Zero-Upload Local Prompt & Agent Tools**: https://tryouraitools.com/tools/promptvault/
+- **Free 1-Page AI Coding Rules & MCP Security Checklist (Gist)**: https://gist.github.com/xiaomo945/8247a784a282a3f4110a50edad7a7390
 - **Compliance & Agent Engineering Guides**: https://tryouraitools.com/guides/
 - **Enterprise Agentic Ops & MCP Security Kit ($99) & $49 Token Cost Guardrail Kit**: https://tryouraitools.com/kit/
 
