@@ -1,5 +1,7 @@
 # MCP Security, Secret Leak & Prompt Cache Token Auditor (`mcp-security-token-auditor`)
 
+> **Free Sample ($0+ PWYW) + $9 1-Click Starter Pack**: Grab the free [$0+ Freelance Billing & Scope Shield Notion OS (Gumroad)](https://9062378722276.gumroad.com/l/2027-freelance-billing-scope-shield-notion-os?utm_source=github_readme) or unlock the full [$9 Founder Quick-Start Compliance Starter Pack (Creem)](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX?utm_source=github_readme).
+
 <!-- TOP_CHECKOUT_BAR_V1 -->
 > **Try Live in 3 Seconds (Zero Login Edge API):** `curl -sS https://einvoice-api.tryouraitools.com/health` | [Enterprise MCP Security Vaults](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme_top&utm_campaign=mcp-security-token-auditor)
 > **1-Click Pro Upgrades (Instant Creem Checkout):** [**$9 Starter Pack (DK0)**](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX) | [**$99 Enterprise Agentic & MCP Security Kit**](https://www.creem.io/product/prod_16fw24nO1tRqg2yCgnfcBs) | [**$499/yr Agency Pro (All Vaults + Scale API)**](https://www.creem.io/product/prod_2F40OK7wnPEyt60UpleMal)
