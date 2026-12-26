@@ -16,12 +16,12 @@
 
 Test **Streamable-HTTP MCP** least-privilege linting, secret-leak scanning, and Prompt Cache Token FinOps directly in Cursor, Claude Desktop, Windsurf, or CI/CD with zero local setup.
 
-- **Hosted MCP Endpoint**: `https://mcp-secops-finops-gateway.f76560453.workers.dev/mcp` (**20 free daily calls, no API key required**)
-- **Discovery & OpenAPI 3.1**: [`/`](https://mcp-secops-finops-gateway.f76560453.workers.dev/) | [`/openapi.json`](https://mcp-secops-finops-gateway.f76560453.workers.dev/openapi.json) | [`/.well-known/mcp.json`](https://mcp-secops-finops-gateway.f76560453.workers.dev/.well-known/mcp.json)
+- **Hosted MCP Endpoint**: `https://secops-api.tryouraitools.com/mcp` (**20 free daily calls, no API key required**)
+- **Discovery & OpenAPI 3.1**: [`/`](https://secops-api.tryouraitools.com/) | [`/openapi.json`](https://secops-api.tryouraitools.com/openapi.json) | [`/.well-known/mcp.json`](https://secops-api.tryouraitools.com/.well-known/mcp.json)
 
 ### 10-Second Zero-Signup Test (`curl`)
 ```bash
-curl -sS -X POST "https://mcp-secops-finops-gateway.f76560453.workers.dev/mcp" \
+curl -sS -X POST "https://secops-api.tryouraitools.com/mcp" \
   -H "Content-Type: application/json" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"prompt-cache-token-audit","arguments":{"modelTier":"claude-opus","runs":[{"inputTokens":100000,"cacheReadTokens":10000,"outputTokens":200}]}}}'
 ```
@@ -31,12 +31,12 @@ curl -sS -X POST "https://mcp-secops-finops-gateway.f76560453.workers.dev/mcp" \
 {
   "mcpServers": {
     "ai-secops-finops": {
-      "url": "https://mcp-secops-finops-gateway.f76560453.workers.dev/mcp"
+      "url": "https://secops-api.tryouraitools.com/mcp"
     }
   }
 }
 ```
-*(Claude Desktop users can connect via `npx -y mcp-remote https://mcp-secops-finops-gateway.f76560453.workers.dev/mcp`.)*
+*(Claude Desktop users can connect via `npx -y mcp-remote https://secops-api.tryouraitools.com/mcp`.)*
 
 ### Free Daily Trial vs Monthly Subscriptions (Cancel Anytime)
 | Plan | Quota | Price | Subscribe |
