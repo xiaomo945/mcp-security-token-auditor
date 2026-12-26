@@ -103,3 +103,6 @@ npm test
 ## 2027 Empirical Benchmark: MCP Schema Token Tax & Cache Invalidation (n=32 npm MCP Servers)
 - **Full Interactive Report (TryOurAITools)**: [https://tryouraitools.com/research/mcp-schema-token-tax-benchmark-2027/](https://tryouraitools.com/research/mcp-schema-token-tax-benchmark-2027/?utm_source=github&utm_medium=readme&utm_campaign=reportB_mcp_tax)
 - **Open Sanitized CSV & SVGs (GitHub Gist)**: [https://gist.github.com/xiaomo945/2844672bc7b16f9b1f8c8e3eaef50a71](https://gist.github.com/xiaomo945/2844672bc7b16f9b1f8c8e3eaef50a71)
+
+### Free Q1 Quick-Check Gist
+- **Google Feb 1 Workspace AI Addendum & MCP Security Checklist (DP-21)**: https://gist.github.com/xiaomo945/c5bf5bab72e149e284b41a029434e1de
