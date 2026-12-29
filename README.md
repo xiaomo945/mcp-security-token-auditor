@@ -116,3 +116,7 @@ npm test
 ### Empirical Research: 2027 Retail & DTC DNSSEC, CAA & IPv6 Security Audit (#40)
 - **Full Empirical Report**: [2027 Retail & DTC DNSSEC, CAA & IPv6 Infrastructure Audit](https://tryouraitools.com/research/retail-dtc-dns-caa-dnssec-ipv6-audit-2027/) (96.0% of retail and DTC domains lack DNSSEC including 0/46 US Mass Retail, 93.2% of Shopify/DTC stores omit CAA records, and 14.7% still run authoritative DNS on GoDaddy)
 - **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/f0ee6f9d9feadf8bd086e9954da2f241)
+
+### Empirical Research: 2027 Retail & DTC /.well-known/ Apple Pay, Mobile Links & security.txt Audit (#44)
+- **Full Empirical Report**: [2027 Retail & DTC /.well-known/ Apple Pay & Security Audit](https://tryouraitools.com/research/retail-dtc-well-known-apple-pay-mobile-security-audit-2027/) (Crawl of 150 retail/DTC brands: 81.6% / 40 of 49 Shopify/DTC stores configure Apple Pay verification vs only 2.0% / 1 of 49 with valid `security.txt` - a 40x deficit - while iOS Universal Links at 49.0% outpace Android App Links at 4.1% by 12x)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/ec250e57536195ee7576bb0150909c9d)
