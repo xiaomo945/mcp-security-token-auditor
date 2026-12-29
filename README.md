@@ -112,3 +112,7 @@ npm test
 
 ### Empirical Research: 2027 Retail & DTC DMARC/BIMI Email Spoofing Audit (#34)
 - **Full Empirical Report**: [2027 Retail & DTC DMARC/BIMI Email Spoofing Audit](https://tryouraitools.com/research/retail-dtc-dmarc-bimi-email-spoofing-audit-2027/) (40.4% of Shopify/DTC stores lack enforced DMARC vs 4.3% for Mass Retail, creating a 9.3x brand-spoofing exposure gap)
+
+### Empirical Research: 2027 Retail & DTC DNSSEC, CAA & IPv6 Security Audit (#40)
+- **Full Empirical Report**: [2027 Retail & DTC DNSSEC, CAA & IPv6 Infrastructure Audit](https://tryouraitools.com/research/retail-dtc-dns-caa-dnssec-ipv6-audit-2027/) (96.0% of retail and DTC domains lack DNSSEC including 0/46 US Mass Retail, 93.2% of Shopify/DTC stores omit CAA records, and 14.7% still run authoritative DNS on GoDaddy)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/f0ee6f9d9feadf8bd086e9954da2f241)
