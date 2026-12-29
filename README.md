@@ -109,3 +109,6 @@ npm test
 ### Free Q1 Quick-Check Gist
 - **Google Feb 1 Workspace AI Addendum & MCP Security Checklist (DP-21)**: https://gist.github.com/xiaomo945/c5bf5bab72e149e284b41a029434e1de
 - **Offline Compliance Kit (Gumroad Mirror)**: [DP-21 Google Workspace AI & MCP Security Pack ($39/$129)](https://9062378722276.gumroad.com/l/2027-google-workspace-ai-mcp-security-pack?utm_source=github_readme)
+
+### Empirical Research: 2027 Retail & DTC DMARC/BIMI Email Spoofing Audit (#34)
+- **Full Empirical Report**: [2027 Retail & DTC DMARC/BIMI Email Spoofing Audit](https://tryouraitools.com/research/retail-dtc-dmarc-bimi-email-spoofing-audit-2027/) (40.4% of Shopify/DTC stores lack enforced DMARC vs 4.3% for Mass Retail, creating a 9.3x brand-spoofing exposure gap)
